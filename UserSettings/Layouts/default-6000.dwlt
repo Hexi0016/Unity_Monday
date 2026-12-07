@@ -192,8 +192,8 @@ MonoBehaviour:
     y: 0
     width: 509
     height: 551
-  m_MinSize: {x: 200, y: 200}
-  m_MaxSize: {x: 4000, y: 4000}
+  m_MinSize: {x: 201, y: 226}
+  m_MaxSize: {x: 4001, y: 4026}
   m_ActualView: {fileID: 14}
   m_Panes:
   - {fileID: 14}
@@ -273,8 +273,8 @@ MonoBehaviour:
     y: 0
     width: 539
     height: 933
-  m_MinSize: {x: 275, y: 50}
-  m_MaxSize: {x: 4000, y: 4000}
+  m_MinSize: {x: 276, y: 76}
+  m_MaxSize: {x: 4001, y: 4026}
   m_ActualView: {fileID: 19}
   m_Panes:
   - {fileID: 19}
@@ -302,7 +302,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 0
-    y: 43
+    y: 0
     width: 1920
     height: 36
   m_SerializedDataModeController:
@@ -685,7 +685,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 0
-    y: 79
+    y: 24
     width: 508
     height: 525
   m_SerializedDataModeController:
@@ -718,8 +718,8 @@ MonoBehaviour:
       - m_Data: 63822
       m_RenameOverlay:
         m_UserAcceptedRename: 0
-        m_Name: WeaponRoot
-        m_OriginalName: WeaponRoot
+        m_Name: 
+        m_OriginalName: 
         m_EditFieldRect:
           serializedVersion: 2
           x: 0
@@ -727,10 +727,10 @@ MonoBehaviour:
           width: 0
           height: 0
         m_UserData:
-          m_Data: 63822
+          m_Data: 0
         m_IsWaitingForDelay: 0
         m_IsRenaming: 0
-        m_OriginalEventType: 0
+        m_OriginalEventType: 11
         m_IsRenamingFilename: 0
         m_TrimLeadingAndTrailingWhitespace: 0
         m_ClientGUIView: {fileID: 8}
@@ -762,8 +762,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Scene\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 509
-    y: 79
+    x: 510
+    y: 24
     width: 870
     height: 525
   m_SerializedDataModeController:
@@ -1358,7 +1358,7 @@ MonoBehaviour:
   m_Rotation:
     m_Target: {x: 0.0005881744, y: -0.9957385, z: 0.09226762, w: 0.0062675276}
     speed: 2
-    m_Value: {x: 0.00072655757, y: -0.99570405, z: 0.092264414, w: 0.007760941}
+    m_Value: {x: -0.0005881744, y: 0.9957385, z: -0.092267625, w: -0.0062675276}
   m_Size:
     m_Target: 0.59854305
     speed: 2
@@ -1492,7 +1492,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 0
-    y: 630
+    y: 575
     width: 1380
     height: 356
   m_SerializedDataModeController:
@@ -1541,11 +1541,7 @@ MonoBehaviour:
     - m_Data: 63320
     m_LastClickedID:
       m_Data: 63320
-    m_ExpandedIDs:
-    - m_Data: 0
-    - m_Data: 63320
-    - m_Data: 1000000000
-    - m_Data: 2147483647
+    m_ExpandedIDs: []
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1576,11 +1572,7 @@ MonoBehaviour:
     m_SelectedIDs: []
     m_LastClickedID:
       m_Data: 0
-    m_ExpandedIDs:
-    - m_Data: 0
-    - m_Data: 63320
-    - m_Data: 1000000000
-    - m_Data: 2147483647
+    m_ExpandedIDs: []
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1699,8 +1691,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Inspector\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 1381
-    y: 79
+    x: 1382
+    y: 24
     width: 538
     height: 907
   m_SerializedDataModeController:
