@@ -55,8 +55,10 @@
     <Compile Include="Assets\Scripts\PlayerAbilities.cs" />
     <Compile Include="Assets\Scripts\LinearProjectileMovement.cs" />
     <Compile Include="Assets\Scripts\EnemyGrowthModule.cs" />
+    <Compile Include="Assets\Scripts\AutoHealAbilityRuntime.cs" />
     <Compile Include="Assets\Scripts\EnemyMovement.cs" />
     <Compile Include="Assets\Scripts\GamePhaseController.cs" />
+    <Compile Include="Assets\Scripts\AutoHealAbilityData.cs" />
     <Compile Include="Assets\Scripts\StatUpgradeReward.cs" />
     <Compile Include="Assets\Scripts\SurvivalTimer.cs" />
     <Compile Include="Assets\Scripts\SpecialAbilityData.cs" />
@@ -74,9 +76,11 @@
     <Compile Include="Assets\Scripts\UpgradeRewardCard.cs" />
     <Compile Include="Assets\Scripts\AbilityRuntime.cs" />
     <Compile Include="Assets\Scripts\PlayerHUD.cs" />
+    <Compile Include="Assets\Scripts\AttackAmplifyAbilityData.cs" />
     <Compile Include="Assets\Scripts\ResultScreenPresenter.cs" />
     <Compile Include="Assets\Scripts\EnemyHealthUI.cs" />
     <Compile Include="Assets\Scripts\EnemyPool.cs" />
+    <Compile Include="Assets\Scripts\AttackAmplifyAbilityRuntime.cs" />
     <Compile Include="Assets\Scripts\GroundObstacleNode.cs" />
     <Compile Include="Assets\Scripts\LevelUpRewardController.cs" />
     <Compile Include="Assets\Scripts\AbilityContext.cs" />
@@ -89,7 +93,9 @@
     <Compile Include="Assets\Scripts\GameManager.cs" />
     <Compile Include="Assets\Scripts\PlayerStatus.cs" />
     <Compile Include="Assets\Scripts\CameraFollow.cs" />
+    <Compile Include="Assets\Scripts\FrenzyFireAbilityData.cs" />
     <Compile Include="Assets\Scripts\PlayerUnit.cs" />
+    <Compile Include="Assets\Scripts\FrenzyFireAbilityRuntime.cs" />
     <Compile Include="Assets\Scripts\PlayerMovementAnimation.cs" />
     <Compile Include="Assets\Scripts\PlayerExperience.cs" />
   </ItemGroup>
