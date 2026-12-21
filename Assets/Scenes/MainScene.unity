@@ -3227,11 +3227,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ResultScreenPresenter
   textTimeValue: {fileID: 1908171101}
-  textScoreValue: {fileID: 1688322414}
-  textKillValue: {fileID: 1826295650}
-  textLevelValue: {fileID: 514372553}
+  textScoreValue: {fileID: 0}
+  textKillValue: {fileID: 0}
+  textLevelValue: {fileID: 0}
   textMaxHealthValue: {fileID: 0}
-  pointsPerKill: 5
+  pointsPerKill: 1
 --- !u!225 &921212083
 CanvasGroup:
   m_ObjectHideFlags: 0
