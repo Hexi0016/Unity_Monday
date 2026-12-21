@@ -15,8 +15,9 @@ public sealed class CardSlotTween : MonoBehaviour
 
     private Sequence cardSequence;
 
-    private void Start()
+    private void OnEnable()
     {
+        cardSequence?.Kill();
         if (cardSlots == null || cardSlots.Length == 0)
             return;
 
@@ -55,7 +56,7 @@ public sealed class CardSlotTween : MonoBehaviour
         }
     }
 
-    private void OnDestroy()
+    private void OnDisable()
     {
         cardSequence?.Kill();
     }
