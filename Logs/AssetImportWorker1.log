@@ -436,3 +436,21 @@ Received Import Request.
 Start importing Assets/Settings/UniversalRenderPipelineGlobalSettings.asset using Guid(18dc0cd2c080841dea60987a38ce93fa) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fac2ab7c796a61f51e6e7a7b2f8350fc') in 0.0011967 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
 
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.94 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6503 unused Assets / (4.3 MB). Loaded Objects now: 7331.
+Memory consumption went from 150.5 MB to 146.2 MB.
+Total: 8.016100 ms (FindLiveObjects: 0.677000 ms CreateObjectMapping: 0.601200 ms MarkObjects: 4.444600 ms  DeleteObjects: 2.291700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 74.909816 seconds.
+  path: Assets/Prefabs/Enemy.prefab
+  artifactKey: Guid(433a1eb551a4b9e448c2da9d2329161d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Enemy.prefab using Guid(433a1eb551a4b9e448c2da9d2329161d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2784d57117da189388eb86284dc7bdd8') in 0.5727184 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 175
+
