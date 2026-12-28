@@ -1811,13 +1811,13 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: 
+      - m_Target: {fileID: 693094261}
+        m_TargetAssemblyTypeName: GameFlowController, Assembly-CSharp
+        m_MethodName: ReturnToTitle
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
@@ -2322,7 +2322,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 529250984}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 693094261}
+        m_TargetAssemblyTypeName: GameFlowController, Assembly-CSharp
+        m_MethodName: Resume
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &529250984
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3227,11 +3239,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ResultScreenPresenter
   textTimeValue: {fileID: 1908171101}
-  textScoreValue: {fileID: 1688322414}
-  textKillValue: {fileID: 1826295650}
-  textLevelValue: {fileID: 514372553}
+  textScoreValue: {fileID: 0}
+  textKillValue: {fileID: 0}
+  textLevelValue: {fileID: 0}
   textMaxHealthValue: {fileID: 0}
-  pointsPerKill: 5
+  pointsPerKill: 1
 --- !u!225 &921212083
 CanvasGroup:
   m_ObjectHideFlags: 0
